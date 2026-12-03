@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Netherite Smith Fix",
+    "description": "Removes the need for netherite smithing templates.",
+    "uuid": "2f413b18-6e93-4929-9f78-43421994ff17",
+    "version": [1,0,0],
+    "min_engine_version": [1,20,0]
+  },
+  "modules": [
+    {
+      "version": [1,0,0],
+      "uuid": "e5647fb6-80d5-4f48-835f-f7e22bcba8b0",
+      "type": "data"
+    }
+  ]
+}

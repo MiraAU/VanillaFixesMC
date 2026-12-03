@@ -1,0 +1,31 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Vanilla Fixes",
+	"description": "Addon which tweaks vanilla Minecraft.",
+    "uuid": "6c32d65f-6ba5-433e-9b30-596f0b3249f2",
+    "version": [1,0,0],
+    "min_engine_version": [1,13,0]
+  },
+  "modules": [
+	{
+      "type": "data",
+      "uuid": "a0b3ca5d-13c3-4c2a-9d52-42b35d32c1a7",
+      "version": [1,0,0]
+    }
+  ],
+  "dependencies": [
+	{
+	  "uuid": "2f413b18-6e93-4929-9f78-43421994ff17",
+	  "version": [1,0,0]
+	},
+	{
+	  "uuid": "a9f9d8e5-df42-446b-bf0a-21829c871354",
+	  "version": [1,0,0]
+	},
+	{
+	  "uuid": "15aeba04-0cfc-4b9e-90de-5ea320ffea5c",
+	  "version": [1,0,0]
+	}
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Glistering Melon Fix",
+	"description": "Made glistering melons edible.",
+    "uuid": "15aeba04-0cfc-4b9e-90de-5ea320ffea5c",
+    "version": [1,0,0],
+    "min_engine_version": [1,16,100]
+  },
+  "modules": [
+	{
+      "type": "data",
+      "uuid": "aa1014b7-d25f-4ddd-868f-60a13e5b0e63",
+      "version": [1,0,0]
+    }
+  ]
+}
